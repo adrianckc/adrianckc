@@ -2,36 +2,34 @@
 
 [**English portfolio →**](https://github.com/adrianckc/SOC-Investigation-Portfolio#readme) · [**繁體中文作品集 →**](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/README.zh-HK.md)
 
+I built eight Python tools to help SOC analysts investigate alerts and hand over open cases. The tools share one dashboard.
+
+我開發了八個 Python 工具，讓 SOC 分析員在同一個儀表板調查警報，並把未完成的工作交給下一更。
+
 **Offline simulation · 離線模擬**　IBM QRadar · Microsoft Sentinel · Splunk · Elastic
 
-I built eight Blue Team tools and connected them in one SOC dashboard. I tested them offline with synthetic data in each platform’s export format. No live SIEM was connected.
+I used simulated data only. No live SIEM was connected.<br>四個平台的測試都只用模擬資料，沒有連接實際運作的 SIEM。
 
-我開發了八個藍隊工具，整合到同一個 SOC 儀表板。我按上述四個平台的匯出格式製作合成資料，全程離線測試，沒有連接實際運作的 SIEM。
+## What each tool does · 八個工具各自做甚麼？
 
-## Eight tools, eight questions · 八個工具各自解決甚麼問題？
-
-| Tool · 工具 | Question it answers · 調查問題 |
+| Tool · 工具 | How it helps · 解決甚麼問題？ |
 | --- | --- |
-| [**MissedSignal**](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/MissedSignal/README.md)<br>[漏報排查](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/MissedSignal/README.zh-HK.md) | Why did the rule miss a sign-in recorded in the logs?<br>日誌有登入紀錄，為何規則沒有發出警報？ |
-| [**ClosureLens**](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/ClosureLens/README.md)<br>[結案證據覆核](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/ClosureLens/README.zh-HK.md) | Does the evidence support closing the case?<br>哪些結案理由欠缺證據或與紀錄矛盾？ |
-| [**ExposureLedger**](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/ExposureLedger/README.md)<br>[外寄電郵追查](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/ExposureLedger/README.zh-HK.md) | Which forwarded emails reached an external address?<br>哪些轉寄郵件確實送達外部地址？ |
-| [**BlockImpact**](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/BlockImpact/README.md)<br>[封鎖影響評估](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/BlockImpact/README.zh-HK.md) | Which services could a domain or IP block disrupt?<br>封鎖網域或 IP 會影響哪些業務服務？ |
-| [**SightImpact**](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/SightImpact/README.md)<br>[日誌保留試算](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/SightImpact/README.zh-HK.md) | What would shorter log retention save, and which checks would we lose?<br>縮短日誌保留期能省多少錢，又會失去哪幾項偵測？ |
-| [**QueueTwin**](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/QueueTwin/README.md)<br>[人手與積壓試算](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/QueueTwin/README.zh-HK.md) | How many alerts would still be waiting with this staffing level?<br>按這個人手安排，交更時還會積壓多少警報？ |
-| [**SecondLook**](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/SecondLook/README.md)<br>[結案判斷演練](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/SecondLook/README.zh-HK.md) | Would pressure to clear the queue change my decision?<br>證據不變，催促結案會否改變我的判斷？ |
-| [**ShiftTrace**](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/ShiftTrace/README.md)<br>[交更工作追蹤](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/ShiftTrace/README.zh-HK.md) | Who took over each task, and what proves it was completed?<br>誰接手了未完成的工作？有甚麼完成證明？ |
+| [**MissedSignal**](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/MissedSignal/README.md)<br>[漏報排查](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/MissedSignal/README.zh-HK.md) | Helps analysts find out why the SIEM did not trigger an alert.<br>協助分析員查明 SIEM 為何沒有發出警報。 |
+| [**ClosureLens**](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/ClosureLens/README.md)<br>[結案證據覆核](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/ClosureLens/README.zh-HK.md) | Checks whether there is enough evidence to close a case.<br>檢查現有證據是否足以結案。 |
+| [**ExposureLedger**](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/ExposureLedger/README.md)<br>[外寄電郵追查](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/ExposureLedger/README.zh-HK.md) | Traces emails to confirm which ones reached an external address.<br>追查哪些電郵已送達外部地址。 |
+| [**BlockImpact**](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/BlockImpact/README.md)<br>[封鎖影響評估](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/BlockImpact/README.zh-HK.md) | Shows which systems could be affected by blocking a domain or IP address.<br>列出封鎖網域或 IP 地址後可能受影響的系統。 |
+| [**SightImpact**](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/SightImpact/README.md)<br>[日誌保留試算](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/SightImpact/README.zh-HK.md) | Shows which alerts could be missed if logs are deleted sooner.<br>指出提早刪除日誌可能令哪些警報無法觸發。 |
+| [**QueueTwin**](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/QueueTwin/README.md)<br>[人手與積壓試算](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/QueueTwin/README.zh-HK.md) | Estimates how team size affects the number of alerts waiting for review.<br>估算不同人手安排下，會有多少警報仍待處理。 |
+| [**SecondLook**](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/SecondLook/README.md)<br>[結案判斷演練](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/SecondLook/README.zh-HK.md) | Tests whether pressure to close a case changes an analyst’s decision.<br>測試催促結案會否改變分析員的判斷。 |
+| [**ShiftTrace**](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/ShiftTrace/README.md)<br>[交更工作追蹤](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/ShiftTrace/README.zh-HK.md) | Shows the next shift who owns each open task and when it is due.<br>列出每項未完成工作的負責人和限期，方便下一更跟進。 |
 
-## One case across eight tools · 同一宗個案如何分工？
+## One case, one decision · 這宗個案可以結案嗎？
 
-**The first email reached an external address 14 minutes before the sign-in.** Would you close the case?
+A forwarded email reached an external address **14 minutes before** the recorded sign-in. I would keep the case open, check earlier sessions and hand the remaining tasks to the next shift.
 
-**第一封電郵早在登入前 14 分鐘已送達外部地址。** 你會結案嗎？
+第一封轉寄電郵比日誌記錄的登入時間早 **14 分鐘** 送達外部地址。我會暫緩結案，翻查更早的登入紀錄，再把未完成的工作交給下一更。
 
-- **Investigate · 調查**　MissedSignal replays the rule. ClosureLens finds a sign-in that contradicts the report. ExposureLedger confirms two external deliveries. BlockImpact finds two critical systems using the same domain.<br>MissedSignal 重播規則，ClosureLens 發現「沒有成功登入」的說法與證據矛盾。ExposureLedger 證實兩封郵件已送達外部，BlockImpact 查出兩個關鍵系統也曾連接同一網域。
-- **Hand over · 交更**　I would keep the case open and look for an earlier session. ShiftTrace shows who owns the five remaining tasks.<br>我會繼續調查，翻查更早的登入紀錄。ShiftTrace 列明餘下五項工作由誰跟進。
-- **Practise and plan · 演練及規劃**　SightImpact compares log retention options, QueueTwin tests staffing and SecondLook rehearses the closure decision. These exercises are separate from the evidence.<br>SightImpact 比較日誌保留方案，QueueTwin 試算人手，SecondLook 演練結案判斷。演練和試算結果不會當作個案證據。
-
-**Interview demo · 面試示範**　[English walkthrough](https://github.com/adrianckc/SOC-Investigation-Portfolio#readme) · [中文示範](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/README.zh-HK.md)
+[Follow the investigation](https://github.com/adrianckc/SOC-Investigation-Portfolio#readme) · [查看中文調查示範](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/README.zh-HK.md)
 
 Public guides and watermarked screenshots only. Source code and runnable builds stay private.<br>公開作品集只提供介紹和水印示範圖。原始碼及可執行版本均不公開。
 
