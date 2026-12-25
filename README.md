@@ -8,12 +8,22 @@ I built eight Python tools for SOC investigations, case reviews and shift handov
 **Offline simulation · 離線模擬**　IBM QRadar · Microsoft Sentinel · Splunk · Elastic<br>
 Synthetic data only, with no live SIEM connection. 四平台只用合成資料，沒有連接正式 SIEM。
 
-## ClosureLens v2.0 · Interactive Investigation Graph
+## ClosureLens v2.1.0 Stable · 正式版
+
+**Can we close the case?** ClosureLens traces each claim to its evidence and flags conclusions that change when records arrive late. A human reviewer decides whether to close the case.<br>
+**這宗個案可以結案嗎？** ClosureLens 讓覆核員逐項核對結論和證據，指出哪些判斷會因補交紀錄而改變。最終由覆核員決定是否結案。
+
+[**Download source ZIP · 下載原始碼**](https://github.com/adrianckc/ClosureLens-Public/releases/download/v2.1.0/ClosureLens-2.1.0-source.zip) · [SHA-256](https://github.com/adrianckc/ClosureLens-Public/releases/download/v2.1.0/SHA256SUMS.txt) · [Release notes · 中英文版本說明](https://github.com/adrianckc/ClosureLens-Public/releases/tag/v2.1.0)
+
+**Release checks · 2026-12-25** — All [146 ClosureLens tests](https://github.com/adrianckc/ClosureLens-Public/actions/runs/51705598828) passed on Windows and Linux. [CodeQL](https://github.com/adrianckc/ClosureLens-Public/actions/runs/51705191290) and Gitleaks reported no findings. Dependency scans reported no known vulnerabilities.<br>
+**發佈驗證**　Windows 和 Linux 均通過同一套 146 項 ClosureLens 測試。CodeQL 和 Gitleaks 均無發現，依賴掃描亦未發現已知漏洞。
+
+### Interactive Investigation Graph · 互動調查關聯圖
 
 <a href="https://github.com/adrianckc/adrianckc/blob/main/closurelens-v2-graph.png">
   <picture>
     <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/adrianckc/adrianckc/main/closurelens-v2-graph-mobile.png">
-    <img src="closurelens-v2-graph.png" alt="ClosureLens v2.0 · Four simulated SIEM sources converge on three events. 四平台離線模擬，兩份登入紀錄指向同一事件。">
+    <img src="closurelens-v2-graph.png" alt="ClosureLens graph preview (v2.0) · Four simulated SIEM sources converge on three events. 四平台離線模擬，兩份登入紀錄指向同一事件。">
   </picture>
 </a>
 
@@ -21,16 +31,16 @@ Select **Sign-in** in the local dashboard to see how QRadar and Elastic recorded
 
 在本機的 **互動調查關聯圖** 選取「成功登入」，就能看到 QRadar 和 Elastic 的兩份紀錄指向同一次登入。轉寄郵件早了 **14 分鐘** 送達，我會暫緩結案，翻查更早的工作階段紀錄。
 
-[Explore the eight-tool graph](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/ClosureLens/README.md) · [查看八個工具的關聯圖](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/ClosureLens/README.zh-HK.md) · [90-second demo / 90 秒示範](https://github.com/adrianckc/ClosureLens-Public/blob/main/INVESTIGATION_GRAPH.md)
+[Explore the eight-tool graph](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/ClosureLens/README.md) · [查看八個工具的關聯圖](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/ClosureLens/README.zh-HK.md) · [90-second demo / 90 秒示範](https://github.com/adrianckc/ClosureLens-Public/blob/v2.1.0/INVESTIGATION_GRAPH.md)
 
-**Local AI optional · 本機 AI 可選用**　[Run locally](https://github.com/adrianckc/ClosureLens-Public#readme) · [本機啟動說明](https://github.com/adrianckc/ClosureLens-Public/blob/main/README.zh-HK.md)
+**Local AI optional · 本機 AI 可選用**　[Run locally](https://github.com/adrianckc/ClosureLens-Public/blob/v2.1.0/README.md) · [本機啟動說明](https://github.com/adrianckc/ClosureLens-Public/blob/v2.1.0/README.zh-HK.md)
 
 ## What each tool does · 八個工具各自做甚麼？
 
 | Tool · 工具 | How it helps · 解決甚麼問題？ | Code · 原始碼 |
 | --- | --- | --- |
 | [**MissedSignal**](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/MissedSignal/README.md)<br>[漏報排查](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/MissedSignal/README.zh-HK.md) | Helps analysts find out why the SIEM did not trigger an alert.<br>協助分析員查明 SIEM 為何沒有發出警報。 | [GitHub](https://github.com/adrianckc/MissedSignal-Public) |
-| [**ClosureLens v2.0**](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/ClosureLens/README.md)<br>[結案證據覆核](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/ClosureLens/README.zh-HK.md) | Links findings to evidence so a reviewer can decide whether to close the case.<br>把調查結論連到相關證據，讓覆核員判斷能否結案。 | [GitHub](https://github.com/adrianckc/ClosureLens-Public) |
+| [**ClosureLens v2.1.0**](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/ClosureLens/README.md)<br>[結案證據覆核](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/ClosureLens/README.zh-HK.md) | Links findings to evidence so a reviewer can decide whether to close the case.<br>把調查結論連到相關證據，讓覆核員判斷能否結案。 | [GitHub](https://github.com/adrianckc/ClosureLens-Public) |
 | [**ExposureLedger**](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/ExposureLedger/README.md)<br>[外寄電郵追查](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/ExposureLedger/README.zh-HK.md) | Traces emails to confirm which ones reached an external address.<br>追查哪些電郵已送達外部地址。 | [GitHub](https://github.com/adrianckc/ExposureLedger-Public) |
 | [**BlockImpact**](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/BlockImpact/README.md)<br>[封鎖影響評估](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/BlockImpact/README.zh-HK.md) | Shows which systems could be affected by blocking a domain or IP address.<br>列出封鎖網域或 IP 地址後可能受影響的系統。 | [GitHub](https://github.com/adrianckc/BlockImpact-Public) |
 | [**SightImpact**](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/SightImpact/README.md)<br>[日誌保留試算](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/SightImpact/README.zh-HK.md) | Shows which alerts could be missed if logs are deleted sooner.<br>指出提早刪除日誌可能令哪些警報無法觸發。 | [GitHub](https://github.com/adrianckc/SightImpact-Public) |
