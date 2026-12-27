@@ -13,13 +13,16 @@ Synthetic data only, with no live SIEM connection. 四平台只用合成資料�
 **Does this advisory affect us?** I built Signal Desk as a separate tool to compare public advisories with authorised software inventories, flag missing version evidence and draft bilingual updates for managers.<br>
 **這份公告涉及我們的系統嗎？** 我另外開發了 Signal Desk，在本機比對公開公告與獲授權的軟件清單，指出還欠哪些版本證據，並草擬給管理層的中英文回覆。
 
-**Private v1.4.5 · 私人完整版**　On 27 Dec 2026, a clean local run synced all **23 sources**, including seven news feeds, and indexed **137,330 distinct CVEs**. The build passed **242 automated tests**.<br>
-2026 年 12 月 27 日，本機從空白資料庫開始測試，成功同步 **23 個來源**，包括七個 RSS 新聞來源，收錄 **137,330 個不重複 CVE**。私人版通過 **242 項自動測試**。
+**Private v1.4.6 · 私人完整版**　On 27 Dec 2026, a clean local run synced all **23 sources**, including seven news feeds, and indexed **137,401 distinct CVEs**. The build passed **251 automated tests**.<br>
+2026 年 12 月 27 日，本機從空白資料庫開始測試，成功同步 **23 個來源**，包括七個 RSS 新聞來源，收錄 **137,401 個不重複 CVE**。私人版通過 **251 項自動測試**。
+
+I added checks for missing or repeated records during NVD imports. Two reads of the same 90-day window using different page sizes returned the same **112,342 CVE IDs**.<br>
+我為 NVD 匯入流程加入漏項及重複紀錄檢查。以不同分頁大小讀取同一個 90 日時段，兩次均取得相同的 **112,342 個 CVE 編號**。
 
 <a href="https://github.com/adrianckc/SignalDesk-Public#readme">
 <picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/adrianckc/SignalDesk-Public/main/docs/v1.4.5-validation-mobile.png">
-  <img src="https://raw.githubusercontent.com/adrianckc/SignalDesk-Public/main/docs/v1.4.5-validation.png" width="640" alt="Signal Desk v1.4.5 private validation · 私人版測試結果 · © Adrian Choy">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/adrianckc/SignalDesk-Public/main/docs/v1.4.6-validation-mobile.png">
+  <img src="https://raw.githubusercontent.com/adrianckc/SignalDesk-Public/main/docs/v1.4.6-validation.png" width="640" alt="Signal Desk v1.4.6 private validation · 私人版測試結果 · © Adrian Choy">
 </picture>
 </a>
 
