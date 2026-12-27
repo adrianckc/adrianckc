@@ -8,6 +8,39 @@ I built eight Python tools for SOC investigations, case reviews and shift handov
 **Offline simulation · 離線模擬**　IBM QRadar · Microsoft Sentinel · Splunk · Elastic<br>
 Synthetic data only, with no live SIEM connection. 四平台只用合成資料，沒有連接正式 SIEM。
 
+## [Signal Desk](https://github.com/adrianckc/SignalDesk-Public) · Vulnerability triage / 漏洞與修補評估
+
+**Does this advisory affect us?** I built Signal Desk as a separate tool to compare public advisories with authorised software inventories, flag missing version evidence and draft bilingual updates for managers.<br>
+**這份公告涉及我們的系統嗎？** 我另外開發了 Signal Desk，在本機比對公開公告與獲授權的軟件清單，指出還欠哪些版本證據，並草擬給管理層的中英文回覆。
+
+**Private v1.4.5 · 私人完整版**　On 27 Dec 2026, a clean local run synced all **23 sources**, including seven news feeds, and indexed **137,330 distinct CVEs**. The build passed **242 automated tests**.<br>
+2026 年 12 月 27 日，本機從空白資料庫開始測試，成功同步 **23 個來源**，包括七個 RSS 新聞來源，收錄 **137,330 個不重複 CVE**。私人版通過 **242 項自動測試**。
+
+<a href="https://github.com/adrianckc/SignalDesk-Public#readme">
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/adrianckc/SignalDesk-Public/main/docs/v1.4.5-validation-mobile.png">
+  <img src="https://raw.githubusercontent.com/adrianckc/SignalDesk-Public/main/docs/v1.4.5-validation.png" width="640" alt="Signal Desk v1.4.5 private validation · 私人版測試結果 · © Adrian Choy">
+</picture>
+</a>
+
+**Public offline demo · 公開離線示範**　Try three fictional cases and see how the decision changes when the exact build is missing. The full application stays private.<br>
+以三個虛構案例比較版本資料如何影響修補決定。公開下載只含離線示範及歷史統計重算資料，完整版維持私人。
+
+[English guide](https://github.com/adrianckc/SignalDesk-Public#readme) · [繁體中文說明](https://github.com/adrianckc/SignalDesk-Public/blob/main/README.zh-HK.md) · [Demo ZIP / 下載示範](https://github.com/adrianckc/SignalDesk-Public/archive/refs/heads/main.zip) · [Use and licensing / 使用及授權](https://github.com/adrianckc/SignalDesk-Public/blob/main/NOTICE.md)
+
+<details>
+<summary>Preview the offline demo · 預覽中英文離線示範</summary>
+
+**The advisory names 2.4.1. The inventory only says 2.4.** The analyst asks for the exact build before deciding whether the device needs a patch.
+
+![Signal Desk offline demo with fictional software data · © Adrian Choy](https://raw.githubusercontent.com/adrianckc/SignalDesk-Public/main/docs/demo-en.png)
+
+**公告列明受影響版本是 2.4.1，清單卻只寫了 2.4。** 分析員會先索取完整版本號，再判斷裝置是否需要修補。
+
+![Signal Desk 中文離線示範，使用虛構軟件資料 · © Adrian Choy](https://raw.githubusercontent.com/adrianckc/SignalDesk-Public/main/docs/demo-zh-HK.png)
+
+</details>
+
 ## ClosureLens v2.1.0 Stable · 正式版
 
 **Can we close the case?** ClosureLens traces each claim to its evidence and flags conclusions that change when records arrive late. A human reviewer decides whether to close the case.<br>
@@ -48,11 +81,11 @@ Select **Sign-in** in the local dashboard to see how QRadar and Elastic recorded
 | [**SecondLook**](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/SecondLook/README.md)<br>[結案判斷演練](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/SecondLook/README.zh-HK.md) | Tests whether pressure to close a case changes an analyst’s decision.<br>測試催促結案會否改變分析員的判斷。 | [GitHub](https://github.com/adrianckc/SecondLook-Public) |
 | [**ShiftTrace**](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/ShiftTrace/README.md)<br>[交更工作追蹤](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/ShiftTrace/README.zh-HK.md) | Shows the next shift who owns each open task and when it is due.<br>列出每項未完成工作的負責人和限期，方便下一更跟進。 | [GitHub](https://github.com/adrianckc/ShiftTrace-Public) |
 
-**Source and license · 原始碼及授權**
+**Source and license for the eight SOC tools · 八個 SOC 工具的原始碼及授權**
 
-Each `-Public` repository includes the core code, tests, Docker setup and bilingual guides. The original repositories and their histories remain private.
+Each of the eight SOC repositories listed above includes the core code, tests, Docker setup and bilingual guides. The original repositories and their histories remain private.
 
-每個 `-Public` 版本提供核心原始碼、測試、Docker 部署及中英文技術文件。原有儲存庫及提交歷史維持私人。
+上表八個 SOC 工具的公開版本均提供核心原始碼、測試、Docker 部署及中英文技術文件。原有儲存庫及提交歷史維持私人。
 
 My code in the eight public editions is available under [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0). When sharing, include the terms or their URL and the required notice. Contact me separately about commercial use.<br>八個公開版本的原創程式碼採用上述非商業授權。分享時請保留指定署名並附上條款或網址。商業用途請先與我另議。
 
