@@ -13,6 +13,8 @@ I built eight Python tools that share one SOC dashboard, alongside separate AI, 
 **Offline simulation · 離線模擬**　IBM QRadar · Microsoft Sentinel · Splunk · Elastic<br>
 Synthetic data only, with no live SIEM connection. 四平台只用合成資料，沒有連接正式 SIEM。
 
+**Technical article · 技術文章:** [When AI Says an Alert Is Safe: Why SOC Closure Still Needs Evidence](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/docs/WHEN_AI_SAYS_AN_ALERT_IS_SAFE.md) (English)
+
 ## Start here · 精選項目
 
 | Project · 項目 | Start here · 如何開始 | Public scope and verification · 公開範圍與驗證 |
