@@ -15,6 +15,8 @@ Synthetic data only, with no live SIEM connection. 四平台只用合成資料�
 
 **Technical article · 技術文章:** [When AI Says an Alert Is Safe: Why SOC Closure Still Needs Evidence](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/docs/WHEN_AI_SAYS_AN_ALERT_IS_SAFE.md) (English)
 
+**Engineering evidence · 驗收證據:** [Version-pinned validation, CI and benchmarks](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/docs/VALIDATION.md)
+
 ## Start here · 精選項目
 
 | Project · 項目 | Start here · 如何開始 | Public scope and verification · 公開範圍與驗證 |
@@ -29,7 +31,7 @@ Synthetic data only, with no live SIEM connection. 四平台只用合成資料�
 All checks refer to the stated editions and test scenarios. They do not establish production effectiveness or a guarantee of security. No licensing changes are implied.
 以上只反映所列版本及測試情境；公開示範、私人完整版及 Apache-2.0 獨立引擎的驗證與授權分開，不代表正式環境成效或安全保證。
 
-**Experiment · 實驗（2026-12-28）** [MissedSignal indexed replay](https://github.com/adrianckc/MissedSignal-Public/tree/experiment/rust-indexed-replay/experiments/rust-indexed-replay) compared an original Python replay, indexed Python and a Rust CLI on Windows. Both candidates reproduced 3,089 full synthetic reports exactly. Indexed Python was faster than the Rust CLI on all three measured workloads; no Rust integration was made. Linux native and memory testing remain unverified.<br>在 Windows 比較原有 Python、Python 索引及 Rust CLI：兩個候選版本均完整重現 3,089 份合成測試報告。Python 索引在三組測試均比 Rust CLI 快；沒有整合 Rust，Linux 原生及記憶體測試尚未執行。
+**Engineering update · 工程更新 (2026-12-29):** [MissedSignal v1.0.1](https://github.com/adrianckc/MissedSignal-Public/releases/tag/v1.0.1) now integrates indexed Python (no Rust). Windows replay-only benchmarks measured 9.90× sparse and 3.54× dense speedups; small cases are nearly unchanged. [192 regression tests per OS, 3,131 frozen report comparisons, browser and Docker](https://github.com/adrianckc/MissedSignal-Public/actions/runs/52411118276). Synthetic results are not end-to-end speed claims.<br>[MissedSignal v1.0.1](https://github.com/adrianckc/MissedSignal-Public/releases/tag/v1.0.1) 採用 Python 索引，沒有加入 Rust。Windows 合成重播實測稀疏情境快 9.90 倍、密集快 3.54 倍，小型接近原速；[Windows/Linux 各 192 項測試、3,131 組完整報告對照，以及瀏覽器和 Docker 驗收](https://github.com/adrianckc/MissedSignal-Public/actions/runs/52411118276)。並非整個應用程式速度保證。
 
 ## [SignalGuard AI v1.9](https://github.com/adrianckc/SignalGuard-AI-Public) · SOC evidence review / SOC 證據覆核
 
@@ -117,7 +119,7 @@ Select **Sign-in** in the local dashboard to see how QRadar and Elastic recorded
 
 | Tool · 工具 | How it helps · 解決甚麼問題？ | Code · 原始碼 |
 | --- | --- | --- |
-| [**MissedSignal**](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/MissedSignal/README.md)<br>[漏報排查](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/MissedSignal/README.zh-HK.md) | Helps analysts find out why the SIEM did not trigger an alert.<br>協助分析員查明 SIEM 為何沒有發出警報。 | [GitHub](https://github.com/adrianckc/MissedSignal-Public) |
+| [**MissedSignal**](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/MissedSignal/README.md)<br>[漏報排查](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/MissedSignal/README.zh-HK.md) | Helps analysts find out why the SIEM did not trigger an alert.<br>協助分析員查明 SIEM 為何沒有發出警報。 | [GitHub](https://github.com/adrianckc/MissedSignal-Public) · [v1.0.1](https://github.com/adrianckc/MissedSignal-Public/releases/tag/v1.0.1) · [CI](https://github.com/adrianckc/MissedSignal-Public/actions/runs/52411118276) |
 | [**ClosureLens v2.1.0**](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/ClosureLens/README.md)<br>[結案證據覆核](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/ClosureLens/README.zh-HK.md) | Links findings to evidence so a reviewer can decide whether to close the case.<br>把調查結論連到相關證據，讓覆核員判斷能否結案。 | [GitHub](https://github.com/adrianckc/ClosureLens-Public) |
 | [**ExposureLedger**](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/ExposureLedger/README.md)<br>[外寄電郵追查](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/ExposureLedger/README.zh-HK.md) | Traces emails to confirm which ones reached an external address.<br>追查哪些電郵已送達外部地址。 | [GitHub](https://github.com/adrianckc/ExposureLedger-Public) · [v1.0.1](https://github.com/adrianckc/ExposureLedger-Public/releases/tag/v1.0.1) · [CI](https://github.com/adrianckc/ExposureLedger-Public/actions/runs/52407761511) |
 | [**BlockImpact**](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/BlockImpact/README.md)<br>[封鎖影響評估](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/BlockImpact/README.zh-HK.md) | Shows which systems could be affected by blocking a domain or IP address.<br>列出封鎖網域或 IP 地址後可能受影響的系統。 | [GitHub](https://github.com/adrianckc/BlockImpact-Public) |
