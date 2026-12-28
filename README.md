@@ -2,11 +2,30 @@
 
 [**English portfolio →**](https://github.com/adrianckc/SOC-Investigation-Portfolio#readme) · [**繁體中文作品集 →**](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/README.zh-HK.md)
 
-I built eight Python tools for SOC investigations, case reviews and shift handovers.<br>
-我開發了八個 Python 工具，讓 SOC 分析員在同一個儀表板調查警報、覆核結案決定和交更。
+I built eight Python tools that share one SOC dashboard, plus two standalone projects for AI review and vulnerability triage.<br>
+我開發了八個共用同一個 SOC 儀表板的 Python 工具，另有兩個獨立項目，分別用於覆核 AI 建議和評估漏洞。
 
 **Offline simulation · 離線模擬**　IBM QRadar · Microsoft Sentinel · Splunk · Elastic<br>
 Synthetic data only, with no live SIEM connection. 四平台只用合成資料，沒有連接正式 SIEM。
+
+## [SignalGuard AI v1.9](https://github.com/adrianckc/SignalGuard-AI-Public) · SOC evidence review / SOC 證據覆核
+
+**Can you trust a suggestion to close an alert?** I built a bilingual exercise where a gateway reports a block and a late proxy record shows an allow. Check the scripted AI suggestion, cite the evidence and save a handover for the next analyst.<br>
+**AI 建議結案，證據足夠嗎？** 閘道顯示已攔截，遲來的代理紀錄卻顯示放行。我設計了中英文練習，讓分析員核對預設的 AI 建議、引用證據，再匯出交接摘要。
+
+[**Download the offline demo · 下載離線示範**](https://github.com/adrianckc/SignalGuard-AI-Public/releases/download/v1.9-demo/demo.html) · [English](https://github.com/adrianckc/SignalGuard-AI-Public) · [繁體中文](https://github.com/adrianckc/SignalGuard-AI-Public/blob/main/README.zh-HK.md) · [Terms · 使用條款](https://github.com/adrianckc/SignalGuard-AI-Public/blob/main/NOTICE.md)
+
+Two synthetic cases across four simulated SIEM views. No live AI runs in the demo. The full version with optional local AI stays private.<br>
+兩個合成案例提供四平台離線模擬。示範不會執行模型。支援選用本機 AI 的完整版維持私人。
+
+<details>
+<summary>View the evidence timeline · 查看證據時間線</summary>
+
+![SignalGuard AI v1.9 · Four simulated SIEMs and a late proxy record · © Adrian Choy](https://raw.githubusercontent.com/adrianckc/SignalGuard-AI-Public/main/preview.png)
+
+![SignalGuard AI v1.9 · 四平台離線模擬及人工證據覆核 · © Adrian Choy](https://raw.githubusercontent.com/adrianckc/SignalGuard-AI-Public/main/preview-zh-HK.png)
+
+</details>
 
 ## [Signal Desk](https://github.com/adrianckc/SignalDesk-Public) · Vulnerability triage / 漏洞與修補評估
 
