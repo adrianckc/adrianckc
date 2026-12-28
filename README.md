@@ -1,12 +1,33 @@
+# SOC & Security Engineering | Evidence-driven Investigation, DFIR and Trustworthy AI
+
 [![SOC Investigation Portfolio · SOC 調查作品集 · @adrianckc](soc-investigation.png)](https://github.com/adrianckc/SOC-Investigation-Portfolio#readme)
 
 [**English portfolio →**](https://github.com/adrianckc/SOC-Investigation-Portfolio#readme) · [**繁體中文作品集 →**](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/README.zh-HK.md)
 
-I built eight Python tools that share one SOC dashboard, plus two standalone projects for AI review and vulnerability triage.<br>
-我開發了八個共用同一個 SOC 儀表板的 Python 工具，另有兩個獨立項目，分別用於覆核 AI 建議和評估漏洞。
+I build local-first security engineering tools for SOC investigations, evidence review, detection replay, vulnerability triage and Linux DFIR. My production SIEM administration experience is IBM QRadar; I use Elastic as an end user. Microsoft Sentinel, Splunk and the other portfolio views are synthetic simulations.<br>
+我開發本機優先的資訊保安工程工具，涵蓋 SOC 調查、證據覆核、偵測重播、漏洞評估及 Linux DFIR。我在正式環境管理過的 SIEM 是 IBM QRadar；Elastic 方面屬用戶經驗，Microsoft Sentinel、Splunk 及其他作品集視圖均屬合成模擬。
+
+I built eight Python tools that share one SOC dashboard, alongside separate AI, vulnerability, review-engine and Rust DFIR projects.<br>
+八個 Python 工具共用 SOC 儀表板，另有獨立 AI、漏洞評估、證據引擎及 Rust DFIR 項目。
 
 **Offline simulation · 離線模擬**　IBM QRadar · Microsoft Sentinel · Splunk · Elastic<br>
 Synthetic data only, with no live SIEM connection. 四平台只用合成資料，沒有連接正式 SIEM。
+
+## Start here · 精選項目
+
+| Project · 項目 | Start here · 如何開始 | Public scope and verification · 公開範圍與驗證 |
+| --- | --- | --- |
+| [SOC Investigation Portfolio](https://github.com/adrianckc/SOC-Investigation-Portfolio) | [中文案例](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/docs/CASE_STUDY.zh-HK.md) · [English](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/docs/CASE_STUDY.md) | Eight tools under PolyForm Noncommercial; simulated evidence, no live SIEM |
+| [SignalGuard AI v1.9](https://github.com/adrianckc/SignalGuard-AI-Public/releases/tag/v1.9-demo) | [Offline HTML demo](https://github.com/adrianckc/SignalGuard-AI-Public/releases/download/v1.9-demo/demo.html) | Scripted suggestions, public demo terms; README documents 120 Chrome combinations, not AI accuracy |
+| [Signal Desk](https://github.com/adrianckc/SignalDesk-Public) | [Offline demo ZIP](https://github.com/adrianckc/SignalDesk-Public/archive/refs/heads/main.zip) | No software license granted for public demo; six public historical recount tests; 251 tests and 23 sources refer to private v1.4.6 as reported |
+| [ClosureLens dashboard v2.1.0](https://github.com/adrianckc/ClosureLens-Public/releases/tag/v2.1.0) | [Source ZIP](https://github.com/adrianckc/ClosureLens-Public/releases/download/v2.1.0/ClosureLens-2.1.0-source.zip) | PolyForm Noncommercial; [146 public release tests](https://github.com/adrianckc/ClosureLens-Public/actions/runs/51705598828) per release documentation; human review |
+| [ClosureLens Review Engine v2.1.1](https://github.com/adrianckc/ClosureLens-Review-Engine/releases/tag/v2.1.1) | [Python CLI/library](https://github.com/adrianckc/ClosureLens-Review-Engine#quick-start) | Apache-2.0 standalone source, [Windows/Linux and supply-chain checks](https://github.com/adrianckc/ClosureLens-Review-Engine/actions/runs/52266575745); separate from dashboard |
+| [DFIR Lab Rust v0.3.0](https://github.com/adrianckc/DFIR-Lab-Rust/releases/tag/v0.3.0) | [Build from source](https://github.com/adrianckc/DFIR-Lab-Rust#build-and-try-the-offline-demo) | Apache-2.0 offline source-only lab; [Windows/Linux checks](https://github.com/adrianckc/DFIR-Lab-Rust/actions/runs/52322608267); bounded synthetic journal, auth and audit exports |
+
+All checks refer to the stated editions and test scenarios. They do not establish production effectiveness or a guarantee of security. No licensing changes are implied.
+以上只反映所列版本及測試情境；公開示範、私人完整版及 Apache-2.0 獨立引擎的驗證與授權分開，不代表正式環境成效或安全保證。
+
+**Experiment · 實驗（2026-12-28）** [MissedSignal indexed replay](https://github.com/adrianckc/MissedSignal-Public/tree/experiment/rust-indexed-replay/experiments/rust-indexed-replay) compared an original Python replay, indexed Python and a Rust CLI on Windows. Both candidates reproduced 3,089 full synthetic reports exactly. Indexed Python was faster than the Rust CLI on all three measured workloads; no Rust integration was made. Linux native and memory testing remain unverified.<br>在 Windows 比較原有 Python、Python 索引及 Rust CLI：兩個候選版本均完整重現 3,089 份合成測試報告。Python 索引在三組測試均比 Rust CLI 快；沒有整合 Rust，Linux 原生及記憶體測試尚未執行。
 
 ## [SignalGuard AI v1.9](https://github.com/adrianckc/SignalGuard-AI-Public) · SOC evidence review / SOC 證據覆核
 
