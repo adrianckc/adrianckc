@@ -13,6 +13,8 @@ I built eight Python tools that share one SOC dashboard, alongside separate AI, 
 **Offline simulation · 離線模擬**　IBM QRadar · Microsoft Sentinel · Splunk · Elastic<br>
 Synthetic data only, with no live SIEM connection. 四平台只用合成資料，沒有連接正式 SIEM。
 
+**Flagship demo · 旗艦示範 (3:50):** [Download the narrated ClosureLens walkthrough](https://github.com/adrianckc/SOC-Investigation-Portfolio/releases/download/closurelens-demo-v2.1.0/ClosureLens_Flagship_Demo_EN_Voiceover.mp4) · [字幕、講稿及校驗碼 / Captions, transcript & checksums](https://github.com/adrianckc/SOC-Investigation-Portfolio/releases/tag/closurelens-demo-v2.1.0)<br>English narration and captions; actual v2.1.0 application screens, synthetic SOC case only. 英文配音及字幕，以實際程式畫面演示合成案例。
+
 **Technical article · 技術文章:** [When AI Says an Alert Is Safe: Why SOC Closure Still Needs Evidence](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/docs/WHEN_AI_SAYS_AN_ALERT_IS_SAFE.md) (English)
 
 **Engineering evidence · 驗收證據:** [Version-pinned validation, CI and benchmarks](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/docs/VALIDATION.md)
