@@ -1,24 +1,51 @@
 # Adrian Choy · SOC Systems Analyst｜SOC 系統分析員
 
-[![SOC Investigation Portfolio · SOC 調查作品集 · @adrianckc](soc-investigation.png)](https://github.com/adrianckc/SOC-Investigation-Portfolio#readme)
+**IBM QRadar Administration · Detection Engineering · Incident Response**<br>
+**QRadar 生產環境管理 · 偵測工程 · 事故應變**
 
-[**English portfolio →**](https://github.com/adrianckc/SOC-Investigation-Portfolio#readme) · [**繁體中文作品集 →**](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/README.zh-HK.md)
+I lead four Analyst Programmers in SIEM troubleshooting and incident response. I wrote most of our SOC’s QRadar detection rules and worked with our vendor on two upgrades that resolved a processing bottleneck.
 
-## IBM QRadar Administration & Detection Engineering｜QRadar 實戰管理與偵測工程
-
-I’m a SOC Systems Analyst. I administer **IBM QRadar** in production and lead four Analyst Programmers in SIEM troubleshooting and incident response. I wrote most of our SOC’s QRadar detection rules, from defining use cases with other teams to testing and tuning the rules to reduce false positives.<br>
-我在 SOC 擔任系統分析員，負責管理正式環境的 **IBM QRadar**，帶領四位分析程式員排查 SIEM 故障及處理保安事故。我與各部門釐清偵測需求，編寫了 SOC 大部分 QRadar 偵測規則，並透過測試及調校減少誤報。
+我帶領四位分析程式員排查 SIEM 故障及處理事故，編寫了 SOC 大部分 QRadar 偵測規則，並與供應商合作，透過兩次升級解決事件處理容量不足的問題。
 
 QRadar is the only SIEM I administer in production. I use Elastic as an end user. Microsoft Sentinel and Splunk appear here only in offline simulations.<br>
 我在正式環境只管理過 QRadar，使用 Elastic 的經驗限於用戶操作。Microsoft Sentinel 和 Splunk 只用於作品集的離線模擬。
 
-## Independent projects｜個人作品
+[**English portfolio →**](https://github.com/adrianckc/SOC-Investigation-Portfolio#readme) · [**繁體中文作品集 →**](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/README.zh-HK.md)
+
+[Watch the 55-second ClosureLens v2.2.0 demo · 觀看 55 秒示範](https://github.com/adrianckc/SOC-Investigation-Portfolio/releases/download/closurelens-demo-v2.2.0-cinetic/ClosureLens_v2.2.0_Cinetic_LinkedIn_55s.mp4)
+
+## Four independent projects · 四個個人作品
+
+**Offline SIEM exercises · SIEM 離線練習**　IBM QRadar · Microsoft Sentinel · Splunk · Elastic<br>
+The four SIEM views use synthetic records only. 四平台以合成資料模擬，沒有連接正式 SIEM。
+
+- **[ClosureLens](https://github.com/adrianckc/ClosureLens-Public)** · Is the evidence enough to close an alert? Check what changes when a late record arrives.<br>新紀錄到達後，原先的結案判斷是否仍有證據支持？
+- **[Detection Engineering Graph](https://github.com/adrianckc/Detection-Engineering-Graph)** · Find the rules to retest after a shared condition changes.<br>修改共用條件後，找出需要重測的偵測規則。
+- **[SentinelTrace](https://github.com/adrianckc/SentinelTrace) · Windows DFIR** · Trace file writes and network connections to the processes behind them.<br>從檔案寫入和網絡連線追查相關 Windows 程序。
+- **[AI Log Parser Evaluation Lab](https://github.com/adrianckc/AI-Log-Parser-Evaluation-Lab) · AI Security Validation** · Compare AI-generated parsers with a manual baseline on unseen logs.<br>用未見過的日誌測試 AI 產生的解析器，與手寫基準比較。
+
+[![SOC Investigation Portfolio · SOC 調查作品集 · @adrianckc](soc-investigation.png)](https://github.com/adrianckc/SOC-Investigation-Portfolio#readme)
+
+**Engineering evidence · 驗收證據:** [Version-pinned validation, CI and benchmarks](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/docs/VALIDATION.md)
+
+<details>
+<summary>SOC experience and other independent projects · 實戰經驗及其他個人作品</summary>
+
+## SOC experience · SOC 實戰經驗
+
+I worked with our vendor on two QRadar architecture upgrades to resolve an event processing bottleneck. I analysed event rates, coordinated acceptance tests and monitored throughput after rollout.<br>
+我與供應商合作，透過兩次 QRadar 架構升級解決事件處理容量不足的問題。我負責分析事件量、統籌驗收測試及監察升級後的處理量。
+
+For three consecutive years, I took part in Hong Kong-wide cyber defence exercises, leading SOC colleagues in threat hunting and real-time rule tuning.<br>
+我連續三年參與全港攻防演練，帶領 SOC 同事進行威脅狩獵及即時調校偵測規則。\n\n## Independent projects｜個人作品
 
 - **DFIR · 數碼鑑證及事故應變** — [SentinelTrace](https://github.com/adrianckc/SentinelTrace) links Windows file writes and connections to processes. [Linux DFIR Lab](https://github.com/adrianckc/DFIR-Lab-Rust) verifies exported Linux case records offline.<br>用 SentinelTrace 追查寫入檔案或建立連線的 Windows 程序，用 Linux DFIR Lab 離線核對個案紀錄。
 - **AI Security Validation · AI 安全驗證** — [AI Log Parser Evaluation Lab](https://github.com/adrianckc/AI-Log-Parser-Evaluation-Lab) checks AI-generated parsers for misread fields. [SignalGuard AI](https://github.com/adrianckc/SignalGuard-AI-Public) lets analysts challenge scripted AI advice against conflicting logs.<br>用新日誌檢查 AI 產生的解析器有否讀錯欄位，亦可在 SignalGuard AI 用互相矛盾的紀錄覆核預設建議。
 
-**Offline SIEM exercises · SIEM 離線練習**　IBM QRadar · Microsoft Sentinel · Splunk · Elastic<br>
-The four SIEM views use synthetic records only. 四平台以合成資料模擬，沒有連接正式 SIEM。
+</details>
+
+<details>
+<summary>Windows and Linux DFIR, SIEM labs and downloads · 數碼鑑證、SIEM 實驗及下載</summary>
 
 ## Windows DFIR & SIEM engineering · Windows 鑑證與偵測工程
 
@@ -57,6 +84,11 @@ All checks refer to the stated editions and test scenarios. They do not establis
 以上只反映所列版本及測試情境；公開示範、私人完整版及 Apache-2.0 獨立引擎的驗證與授權分開，不代表正式環境成效或安全保證。
 
 **Engineering update · 工程更新 (2026-12-29):** [MissedSignal v1.0.1](https://github.com/adrianckc/MissedSignal-Public/releases/tag/v1.0.1) now integrates indexed Python (no Rust). Windows replay-only benchmarks measured 9.90× sparse and 3.54× dense speedups; small cases are nearly unchanged. [192 regression tests per OS, 3,131 frozen report comparisons, browser and Docker](https://github.com/adrianckc/MissedSignal-Public/actions/runs/52411118276). Synthetic results are not end-to-end speed claims.<br>[MissedSignal v1.0.1](https://github.com/adrianckc/MissedSignal-Public/releases/tag/v1.0.1) 採用 Python 索引，沒有加入 Rust。Windows 合成重播實測稀疏情境快 9.90 倍、密集快 3.54 倍，小型接近原速；[Windows/Linux 各 192 項測試、3,131 組完整報告對照，以及瀏覽器和 Docker 驗收](https://github.com/adrianckc/MissedSignal-Public/actions/runs/52411118276)。並非整個應用程式速度保證。
+
+</details>
+
+<details>
+<summary>SignalGuard AI and Signal Desk · AI 建議與漏洞覆核示範</summary>
 
 ## [SignalGuard AI v1.10](https://github.com/adrianckc/SignalGuard-AI-Public) · SOC evidence review / SOC 證據覆核
 
@@ -113,6 +145,11 @@ I added checks for missing or repeated records during NVD imports. Two reads of 
 
 </details>
 
+</details>
+
+<details>
+<summary>ClosureLens, investigation graph and all eight tools · 結案覆核、關聯圖及八個工具</summary>
+
 ## ClosureLens v2.2.0 Stable · 正式版
 
 **Can we close the case?** ClosureLens traces each claim to its evidence and flags conclusions that change when records arrive late. A human reviewer decides whether to close the case.<br>
@@ -161,10 +198,4 @@ Each of the eight SOC repositories listed above includes the core code, tests, D
 
 My code in the eight public editions is available under [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0). When sharing, include the terms or their URL and the required notice. Contact me separately about commercial use.<br>八個公開版本的原創程式碼採用上述非商業授權。分享時請保留指定署名並附上條款或網址。商業用途請先與我另議。
 
-## SOC experience · SOC 實戰經驗
-
-I worked with our vendor on two QRadar architecture upgrades to resolve an event processing bottleneck. I analysed event rates, coordinated acceptance tests and monitored throughput after rollout.<br>
-我與供應商合作，透過兩次 QRadar 架構升級解決事件處理容量不足的問題。我負責分析事件量、統籌驗收測試及監察升級後的處理量。
-
-For three consecutive years, I took part in Hong Kong-wide cyber defence exercises, leading SOC colleagues in threat hunting and real-time rule tuning.<br>
-我連續三年參與全港攻防演練，帶領 SOC 同事進行威脅狩獵及即時調校偵測規則。
+</details>
