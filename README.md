@@ -1,14 +1,21 @@
-# Adrian Choy · SOC, SIEM engineering & incident response
+# Adrian Choy · SOC Systems Analyst｜SOC 系統分析員
 
 [![SOC Investigation Portfolio · SOC 調查作品集 · @adrianckc](soc-investigation.png)](https://github.com/adrianckc/SOC-Investigation-Portfolio#readme)
 
 [**English portfolio →**](https://github.com/adrianckc/SOC-Investigation-Portfolio#readme) · [**繁體中文作品集 →**](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/README.zh-HK.md)
 
-I’m a Systems Analyst. I administer IBM QRadar, design detection rules and lead four Analyst Programmers in SIEM troubleshooting and incident response.<br>
-我任職系統分析員，負責管理 IBM QRadar、設計偵測規則，並帶領四位分析程式員排查 SIEM 故障及處理保安事故。
+## IBM QRadar Administration & Detection Engineering｜QRadar 實戰管理與偵測工程
 
-IBM QRadar is the only SIEM I’ve administered in production. I use Elastic as an end user.<br>
-我在正式環境只管理過 IBM QRadar，Elastic 屬用戶經驗。
+I’m a SOC Systems Analyst. I administer **IBM QRadar** in production and lead four Analyst Programmers in SIEM troubleshooting and incident response. I wrote most of our SOC’s QRadar detection rules, from defining use cases with other teams to testing and tuning the rules to reduce false positives.<br>
+我在 SOC 擔任系統分析員，負責管理正式環境的 **IBM QRadar**，帶領四位分析程式員排查 SIEM 故障及處理保安事故。我與各部門釐清偵測需求，編寫了 SOC 大部分 QRadar 偵測規則，並透過測試及調校減少誤報。
+
+QRadar is the only SIEM I administer in production. I use Elastic as an end user. Microsoft Sentinel and Splunk appear here only in offline simulations.<br>
+我在正式環境只管理過 QRadar，使用 Elastic 的經驗限於用戶操作。Microsoft Sentinel 和 Splunk 只用於作品集的離線模擬。
+
+## Independent projects｜個人作品
+
+- **DFIR · 數碼鑑證及事故應變** — [SentinelTrace](https://github.com/adrianckc/SentinelTrace) links Windows file writes and connections to processes. [Linux DFIR Lab](https://github.com/adrianckc/DFIR-Lab-Rust) verifies exported Linux case records offline.<br>用 SentinelTrace 追查寫入檔案或建立連線的 Windows 程序，用 Linux DFIR Lab 離線核對個案紀錄。
+- **AI Security Validation · AI 安全驗證** — [AI Log Parser Evaluation Lab](https://github.com/adrianckc/AI-Log-Parser-Evaluation-Lab) checks AI-generated parsers for misread fields. [SignalGuard AI](https://github.com/adrianckc/SignalGuard-AI-Public) lets analysts challenge scripted AI advice against conflicting logs.<br>用新日誌檢查 AI 產生的解析器有否讀錯欄位，亦可在 SignalGuard AI 用互相矛盾的紀錄覆核預設建議。
 
 **Offline SIEM exercises · SIEM 離線練習**　IBM QRadar · Microsoft Sentinel · Splunk · Elastic<br>
 The four SIEM views use synthetic records only. 四平台以合成資料模擬，沒有連接正式 SIEM。
@@ -156,6 +163,8 @@ My code in the eight public editions is available under [PolyForm Noncommercial 
 
 ## SOC experience · SOC 實戰經驗
 
-I’m a Systems Analyst in a SOC. **IBM QRadar is the only SIEM I’ve administered in production.** I review detection rules and lead Analyst Programmers in troubleshooting SIEM issues and responding to security incidents. My experience with **Elastic** is as an end user. Microsoft Sentinel and Splunk appear here only in simulations.
+I worked with our vendor on two QRadar architecture upgrades to resolve an event processing bottleneck. I analysed event rates, coordinated acceptance tests and monitored throughput after rollout.<br>
+我與供應商合作，透過兩次 QRadar 架構升級解決事件處理容量不足的問題。我負責分析事件量、統籌驗收測試及監察升級後的處理量。
 
-我在 SOC 擔任系統分析員，負責覆核偵測規則，並帶領分析程式員排查 SIEM 故障及處理資訊保安事故。我在正式環境管理過的 SIEM 只有 **IBM QRadar**。**Elastic** 方面，我只有用戶經驗。Microsoft Sentinel 和 Splunk 在這份作品集中只用於模擬測試。
+For three consecutive years, I took part in Hong Kong-wide cyber defence exercises, leading SOC colleagues in threat hunting and real-time rule tuning.<br>
+我連續三年參與全港攻防演練，帶領 SOC 同事進行威脅狩獵及即時調校偵測規則。
