@@ -16,7 +16,14 @@ A forwarded email arrived **14 minutes before** the first sign-in we could see. 
 
 [**55-second demo · 55 秒示範**](https://github.com/adrianckc/SOC-Investigation-Portfolio/releases/download/closurelens-demo-v2.2.0-cinetic/ClosureLens_v2.2.0_Cinetic_LinkedIn_55s.mp4) · [LAB-008](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/projects/ClosureLens/README.md#lab-008)
 
-Offline SIEM simulation with synthetic data.<br>SIEM 案例均以合成資料作離線模擬。
+**Public demo · 公開示範**<br>
+The video uses synthetic records from offline simulations of IBM QRadar, Microsoft Sentinel, Splunk and Elastic.<br>影片以合成紀錄離線模擬 IBM QRadar、Microsoft Sentinel、Splunk 及 Elastic。
+
+**ClosureLens v3.5 · Private edition · 私人完整版**
+
+I built a human validation workflow to compare manual review, evidence checks and optional local AI assistance. It measures decision accuracy, investigation completeness and time per case. **248 automated tests passed.** Human results are pending.
+
+我設計了真人驗收流程，比較純人手、證據引擎輔助及本地 AI 輔助三種調查方式，記錄判斷準確度、調查完整性及每宗個案所需時間。**248 項自動化測試全部通過**，暫未有真人驗收結果。
 
 [![SOC Investigation Portfolio · SOC 調查作品集](https://raw.githubusercontent.com/adrianckc/adrianckc/main/soc-investigation.png)](https://github.com/adrianckc/SOC-Investigation-Portfolio#readme)
 
